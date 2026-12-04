@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-04
+
+### Changed
+
+- Update scala: v0.26.13 (e8728b1c62ea) to v0.26.14 (c79c32802938).
+
 ## [0.2.2] - 2026-11-29
 
 ### Changed

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "package": {
     "name": "@2h2d/tree-sitter-wasms",
-    "version": "0.2.2"
+    "version": "0.2.3"
   },
   "toolchain": {
     "treeSitter": "tree-sitter 0.27.2",
@@ -169,13 +169,13 @@
     {
       "name": "scala",
       "file": "tree-sitter-scala.wasm",
-      "sha256": "a20d47f191c31efc9bbc67481b71b0109dc9e01cda9422ebd7a7d4d0bb055ce2",
-      "bytes": 4550770,
+      "sha256": "ad2a586a7f8d0ef83b4d2d51bbb06ab1e79e509bc2c81c8accb78f25fa295f3b",
+      "bytes": 4590497,
       "source": {
         "repository": "tree-sitter/tree-sitter-scala",
-        "tag": "v0.26.13",
-        "commit": "e8728b1c62ea096c753a9a70325f77ebbf2192de",
-        "releasedAt": "2026-11-13T08:09:51Z"
+        "tag": "v0.26.14",
+        "commit": "c79c32802938e735c11877af1cff14a3ef88488e",
+        "releasedAt": "2026-11-26T05:39:36Z"
       }
     },
     {
