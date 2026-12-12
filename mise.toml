@@ -25,9 +25,9 @@ strip_components = 1
 bin_path = "bin"
 
 [tools.binaryen]
-version = "134.a"
+version = "133"
 version_prefix = "version_"
-matching = "binaryen-version_134.a"
+matching = "binaryen-version_133"
 strip_components = 1
 bin_path = "bin"
 
