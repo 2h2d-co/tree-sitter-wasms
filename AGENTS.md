@@ -10,6 +10,9 @@
   override for installation or weaken Git, remote URL, or lifecycle-script policy.
 - Run `mise run check` before committing. It runs `hk check --all --check`, `npm test`, `npm audit`, and `npm run pack:dry`, which builds the package.
 - Run `npm run verify:generated` after changing source pins, build code, or toolchain versions.
+- `manifest.json` records each toolchain's `--version` output, and CI rebuilds it on Linux x64.
+  Before pushing a toolchain bump, compare that output from the Linux x64 release binary with the
+  macOS one, for example in `docker run --platform linux/amd64`.
 - Never add `preinstall`, `install`, or `postinstall`, consumer dependencies, bundled dependencies,
   native Node add-ons, or consumer-side build steps.
 - Keep `.github/npm-package-files` synchronized with the exact intended package contents.
