@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Optimize grammar WASMs with Binaryen 134.a and record it in `manifest.json`. The bash, c-sharp,
+  cpp, html, javascript, python, rust, and scala WASMs change; the other grammars build to the same
+  bytes.
+
 ## [0.2.3] - 2026-12-04
 
 ### Changed
