@@ -7,13 +7,13 @@
   "toolchain": {
     "treeSitter": "tree-sitter 0.27.2",
     "wasiSdk": "34.0\nwasi-libc: 2e6fb9d8ee0c\nllvm: 895aa2c896ad\nllvm-version: 23.1.0\nconfig: f992bcc08219",
-    "binaryen": "wasm-opt version 133"
+    "binaryen": "wasm-opt version 134"
   },
   "grammars": [
     {
       "name": "bash",
       "file": "tree-sitter-bash.wasm",
-      "sha256": "f0270796c32f9acfc180e6068d6bef6614b983107b679a247fb63b200c6346e7",
+      "sha256": "aa5a0061e8df18db868c470cb68bbcea3bcc4d1fd094c42408b9cd2ddcbcb073",
       "bytes": 1358587,
       "source": {
         "repository": "tree-sitter/tree-sitter-bash",
@@ -37,7 +37,7 @@
     {
       "name": "cpp",
       "file": "tree-sitter-cpp.wasm",
-      "sha256": "f5ff3ba7af054af846f37dfd2525bdfede95530d5747a8fe30df87d070ece607",
+      "sha256": "c512bd38fd7ac3d9718a256220f03ff81a9b5b469ce339478189f65e142061ef",
       "bytes": 3435982,
       "source": {
         "repository": "tree-sitter/tree-sitter-cpp",
@@ -49,7 +49,7 @@
     {
       "name": "csharp",
       "file": "tree-sitter-c-sharp.wasm",
-      "sha256": "e137386fcdfc2562a058f8048c76ab77b0663a318cb62d8026cd4d2e94944231",
+      "sha256": "e1318f7ed0fc80d5a6ec98b9827828738606afdba0974e8bfbdab41374bc8e2a",
       "bytes": 7252213,
       "source": {
         "repository": "tree-sitter/tree-sitter-c-sharp",
@@ -85,8 +85,8 @@
     {
       "name": "html",
       "file": "tree-sitter-html.wasm",
-      "sha256": "11960fcc4fe3a01930de6bbae9b2c5c4d0a6c16012a5d20cc2069fa5b78d3bbd",
-      "bytes": 18695,
+      "sha256": "acd7857313bdee73a983d7d8942a38e37f3d6a99de8f16c39fb478b36f42dcff",
+      "bytes": 18691,
       "source": {
         "repository": "tree-sitter/tree-sitter-html",
         "tag": "v0.23.2",
@@ -109,8 +109,8 @@
     {
       "name": "javascript",
       "file": "tree-sitter-javascript.wasm",
-      "sha256": "7ccbce5ba189363aee524c4be7f3a0bdb25b961d4c6d2472a8f3aeb526eecbfe",
-      "bytes": 413064,
+      "sha256": "91ce536a30169372be339570d887b48ed5e0280dde5314adcd2dea9b2d209152",
+      "bytes": 413060,
       "source": {
         "repository": "tree-sitter/tree-sitter-javascript",
         "tag": "v0.25.0",
@@ -133,7 +133,7 @@
     {
       "name": "python",
       "file": "tree-sitter-python.wasm",
-      "sha256": "3523e4dc3d12894bbb2f7ea4b86b50eec69aed321c3d9b49271d82ed9f5f79b0",
+      "sha256": "7dae7a163c286b548ba743bdf81173533b34f1791cc9f6ed0643084c7a3b139c",
       "bytes": 456723,
       "source": {
         "repository": "tree-sitter/tree-sitter-python",
@@ -157,8 +157,8 @@
     {
       "name": "rust",
       "file": "tree-sitter-rust.wasm",
-      "sha256": "158bd555055271ba754f52574fc12c8d5c6aa7316fefeddd3fa563297f50d5c8",
-      "bytes": 1115157,
+      "sha256": "01444a647f672d5ea15e47da195e4628ed2fb244b6549ca3860c0b83224dfb81",
+      "bytes": 1115153,
       "source": {
         "repository": "tree-sitter/tree-sitter-rust",
         "tag": "v0.24.2",
@@ -169,8 +169,8 @@
     {
       "name": "scala",
       "file": "tree-sitter-scala.wasm",
-      "sha256": "ad2a586a7f8d0ef83b4d2d51bbb06ab1e79e509bc2c81c8accb78f25fa295f3b",
-      "bytes": 4590497,
+      "sha256": "f8d3703ba7615962ec94d2995a79072630d3009bb83dee9537aaf1f8a4b2ea41",
+      "bytes": 4590485,
       "source": {
         "repository": "tree-sitter/tree-sitter-scala",
         "tag": "v0.26.14",
