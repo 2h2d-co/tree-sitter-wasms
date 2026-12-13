@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- `manifest.json` records Binaryen as `wasm-opt version <number>`, without the release tag that
+  Binaryen's macOS builds append in brackets, so macOS and Linux builds produce the same manifest.
+
 ## [0.2.3] - 2026-12-04
 
 ### Changed

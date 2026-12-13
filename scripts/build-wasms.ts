@@ -15,6 +15,7 @@ import { tmpdir } from "node:os";
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { canonicalJson, isString, parseJsonObject, readSourcesLock, root } from "./lib/project.ts";
+import { binaryenVersion } from "./lib/toolchain.ts";
 
 type PackageJson = {
   name: string;
@@ -117,7 +118,7 @@ export async function buildWasms(destination = root): Promise<void> {
       toolchain: {
         treeSitter: output("tree-sitter", ["--version"]),
         wasiSdk: (await readFile(resolve(wasiSdkRoot, "VERSION"), "utf8")).trim(),
-        binaryen: output("wasm-opt", ["--version"]),
+        binaryen: binaryenVersion(output("wasm-opt", ["--version"])),
       },
       grammars: grammarManifest,
     };
