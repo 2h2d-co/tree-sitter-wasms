@@ -23,6 +23,13 @@
       "firstObservedAt": "2026-11-24T14:51:34Z"
     },
     {
+      "repository": "tree-sitter/tree-sitter-c-sharp",
+      "tag": "v0.25.0",
+      "commit": "3db5b2b504ca9d7d2122d7b6867427960285e30b",
+      "publishedAt": "2026-12-16T16:04:27Z",
+      "firstObservedAt": "2026-12-17T10:57:10Z"
+    },
+    {
       "repository": "tree-sitter/tree-sitter-cpp",
       "tag": "v0.23.4",
       "commit": "f41e1a044c8a84ea9fa8577fdd2eab92ec96de02",
@@ -98,6 +105,13 @@
       "commit": "c79c32802938e735c11877af1cff14a3ef88488e",
       "publishedAt": "2026-11-26T05:39:36Z",
       "firstObservedAt": "2026-11-29T13:22:13Z"
+    },
+    {
+      "repository": "tree-sitter/tree-sitter-scala",
+      "tag": "v0.26.15",
+      "commit": "2fa089df25c34d701f8cf1a3182c1cb6e5db72b3",
+      "publishedAt": "2026-12-13T23:39:30Z",
+      "firstObservedAt": "2026-12-17T10:57:10Z"
     },
     {
       "repository": "tree-sitter/tree-sitter-typescript",
