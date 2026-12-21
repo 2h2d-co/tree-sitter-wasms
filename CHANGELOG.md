@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-12-21
+
+### Changed
+
+- Update scala: v0.26.14 (c79c32802938) to v0.26.15 (2fa089df25c3).
+- Update c-sharp: v0.24.0 (d4bbe18103c3) to v0.25.0 (3db5b2b504ca).
+
 ### Changed
 
 - `manifest.json` records Binaryen as `wasm-opt version <number>`, without the release tag that
