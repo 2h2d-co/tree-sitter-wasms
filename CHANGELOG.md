@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Rebuild all grammar WASMs with Tree-sitter 0.27.3 and wasi-sdk 35 (keeping Binaryen 134.a), and
+  record that toolchain in `manifest.json`. The CLI now prints its Git SHA in `--version`, and
+  all 16 WASM digests change while their byte sizes stay the same.
+
 ## [0.2.4] - 2026-12-21
 
 ### Changed

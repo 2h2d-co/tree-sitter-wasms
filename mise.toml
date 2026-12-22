@@ -16,11 +16,11 @@ jactionlint = "2.7.2"
 zizmor = "1.33.1"
 node = "22.24.0"
 npm = "11.21.3"
-tree-sitter = "0.27.2"
+tree-sitter = "0.27.3"
 
 [tools.wasi-sdk]
-version = "wasi-sdk-34"
-matching = "wasi-sdk-34.0"
+version = "wasi-sdk-35"
+matching = "wasi-sdk-35.0"
 strip_components = 1
 bin_path = "bin"
 
