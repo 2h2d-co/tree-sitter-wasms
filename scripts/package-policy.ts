@@ -113,10 +113,13 @@ function validateManifestPolicy(value: JsonObject): void {
 
 function parsePackResult(output: string): PackResult {
   const parsed: unknown = JSON.parse(output);
-  if (!Array.isArray(parsed) || parsed.length !== 1 || !isPackResult(parsed[0])) {
+  // npm 12 keys the result by package name.
+  const packages: unknown[] =
+    typeof parsed === "object" && parsed !== null ? Object.values(parsed) : [];
+  if (packages.length !== 1 || !isPackResult(packages[0])) {
     throw new Error("npm pack did not report exactly one package");
   }
-  return parsed[0];
+  return packages[0];
 }
 
 function npmOutput(args: string[]): string {
