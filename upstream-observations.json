@@ -23,6 +23,13 @@
       "firstObservedAt": "2026-12-17T10:57:10Z"
     },
     {
+      "repository": "tree-sitter/tree-sitter-c-sharp",
+      "tag": "v0.25.1",
+      "commit": "5d0a9d993d8b6d0c531979d3d27158c17a033679",
+      "publishedAt": "2026-12-24T12:47:11Z",
+      "firstObservedAt": "2026-12-25T11:30:18Z"
+    },
+    {
       "repository": "tree-sitter/tree-sitter-cpp",
       "tag": "v0.23.4",
       "commit": "f41e1a044c8a84ea9fa8577fdd2eab92ec96de02",
