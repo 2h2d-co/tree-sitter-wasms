@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "package": {
     "name": "@2h2d/tree-sitter-wasms",
-    "version": "0.2.4"
+    "version": "0.2.5"
   },
   "toolchain": {
     "treeSitter": "tree-sitter 0.27.3 (a1e07467b9bcfffe154936c496450ef0f7c0e80a)",
@@ -49,13 +49,13 @@
     {
       "name": "csharp",
       "file": "tree-sitter-c-sharp.wasm",
-      "sha256": "4c7b3eadb6410d17eb62306168ec57f973512c5e4c5e0c7f5de7c74dcda0b23c",
-      "bytes": 5402698,
+      "sha256": "61578556f128ffcb8a2a8942969ce6f5161a7a5a5092542ca32b16fec3a120c7",
+      "bytes": 5592743,
       "source": {
         "repository": "tree-sitter/tree-sitter-c-sharp",
-        "tag": "v0.25.0",
-        "commit": "3db5b2b504ca9d7d2122d7b6867427960285e30b",
-        "releasedAt": "2026-12-16T16:04:27Z"
+        "tag": "v0.25.1",
+        "commit": "5d0a9d993d8b6d0c531979d3d27158c17a033679",
+        "releasedAt": "2026-12-24T12:47:11Z"
       }
     },
     {
