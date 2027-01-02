@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.2.5] - 2027-01-02
+
+### Changed
+
+- Update c-sharp: v0.25.0 (3db5b2b504ca) to v0.25.1 (5d0a9d993d8b).
+
 ### Changed
 
 - Rebuild all grammar WASMs with Tree-sitter 0.27.3 and wasi-sdk 35 (keeping Binaryen 134.a), and

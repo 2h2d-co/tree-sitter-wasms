@@ -17,17 +17,17 @@
     },
     {
       "repository": "tree-sitter/tree-sitter-c-sharp",
-      "tag": "v0.25.0",
-      "commit": "3db5b2b504ca9d7d2122d7b6867427960285e30b",
-      "publishedAt": "2026-12-16T16:04:27Z",
-      "firstObservedAt": "2026-12-17T10:57:10Z"
-    },
-    {
-      "repository": "tree-sitter/tree-sitter-c-sharp",
       "tag": "v0.25.1",
       "commit": "5d0a9d993d8b6d0c531979d3d27158c17a033679",
       "publishedAt": "2026-12-24T12:47:11Z",
       "firstObservedAt": "2026-12-25T11:30:18Z"
+    },
+    {
+      "repository": "tree-sitter/tree-sitter-c-sharp",
+      "tag": "v0.25.2",
+      "commit": "6996b92739cc3e9014476f05771b9f1363d93d16",
+      "publishedAt": "2026-12-31T13:45:26Z",
+      "firstObservedAt": "2027-01-02T11:28:10Z"
     },
     {
       "repository": "tree-sitter/tree-sitter-cpp",
